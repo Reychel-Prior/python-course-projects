@@ -1,4 +1,7 @@
 from turtle import Turtle, Screen
+import random
+
+is_race_on = False
 
 screen = Screen()
 screen.setup(width=500, height=400)
@@ -14,5 +17,8 @@ for color in colors:
     new_turtle.goto(x=-220, y=starting_y)
     starting_y += 40
     turtles.append(new_turtle)
+
+if user_bet:
+    is_race_on = True
 
 screen.exitonclick()
