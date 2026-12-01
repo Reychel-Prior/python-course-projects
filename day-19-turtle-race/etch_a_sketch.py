@@ -17,4 +17,7 @@ def move_backwards():
 
 screen.listen()
 screen.onkey(fun=move_forwards, key="w")
+screen.onkey(fun=turn_right, key="d")
+screen.onkey(fun=turn_left, key="a")
+screen.onkey(fun=move_backwards, key="s")
 screen.exitonclick()
