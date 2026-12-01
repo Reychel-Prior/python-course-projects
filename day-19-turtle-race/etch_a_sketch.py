@@ -6,6 +6,15 @@ screen = Screen()
 def move_forwards():
     tilin.forward(10)
 
+def turn_right():
+    tilin.right(5)
+
+def turn_left():
+    tilin.left(5)
+
+def move_backwards():
+    tilin.backward(10)
+
 screen.listen()
-screen.onkey(fun=move_forwards, key="space")
+screen.onkey(fun=move_forwards, key="w")
 screen.exitonclick()
