@@ -8,6 +8,7 @@ class Scoreboard(Turtle):
         self.hideturtle()
         self.score = 0
         self.goto(0, 260)
+        self.color("white")
         self.write_score()
 
 
