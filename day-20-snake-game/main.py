@@ -23,6 +23,10 @@ while game_is_on:
     screen.update()
     time.sleep(0.1)
 
+    # Collisions
+    if snake.head.distance(food) < 15:
+        food.refresh()
+
     snake.move()
 
 
