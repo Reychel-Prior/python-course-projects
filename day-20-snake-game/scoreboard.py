@@ -1,5 +1,7 @@
 from turtle import Turtle
 
+ALIGNMENT = "center"
+FONT = ('Arial', 20, 'normal')
 class Scoreboard(Turtle):
 
     def __init__(self):
@@ -14,7 +16,7 @@ class Scoreboard(Turtle):
 
     def write_score(self):
         self.clear()
-        self.write(f"Score: {self.score}", False, align="center", font=('Arial', 20, 'normal'))
+        self.write(f"Score: {self.score}", False, align=ALIGNMENT, font=FONT)
 
     def add_point(self):
         self.score += 1
