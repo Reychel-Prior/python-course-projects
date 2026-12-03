@@ -24,3 +24,7 @@ class Scoreboard(Turtle):
     def update_score(self):
         self.add_point()
         self.write_score()
+
+    def game_over(self):
+        self.goto(0,0)
+        self.write("GAME OVER", align=ALIGNMENT, font=FONT)
