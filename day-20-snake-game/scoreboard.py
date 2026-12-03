@@ -13,7 +13,8 @@ class Scoreboard(Turtle):
 
 
     def write_score(self):
-        self.write("Score: ", False, align="center", font=('Arial', 20, 'normal'))
+        self.clear()
+        self.write(f"Score: {self.score}", False, align="center", font=('Arial', 20, 'normal'))
 
     def add_point(self):
         self.score += 1
