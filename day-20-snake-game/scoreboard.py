@@ -8,8 +8,15 @@ class Scoreboard(Turtle):
         self.hideturtle()
         self.score = 0
         self.goto(0, 260)
-        self.update_score()
+        self.write_score()
 
+
+    def write_score(self):
+        self.write("Score: ", False, align="center")
+
+    def add_point(self):
+        self.score += 1
 
     def update_score(self):
-        self.write("Score: ", False, align="center")
+        self.add_point()
+        self.write_score()
