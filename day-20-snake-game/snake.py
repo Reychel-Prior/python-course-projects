@@ -6,10 +6,10 @@ class Snake:
 
     def __init__(self):
         self.segments = []
-        self.initialize()
+        self.create_snake()
 
 
-    def initialize(self):
+    def create_snake(self):
         for position in STARTING_POSITIONS:
             new_segment = Turtle(shape="square")
             new_segment.color("white")
