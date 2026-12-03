@@ -1,14 +1,16 @@
 from turtle import Turtle
+
+STARTING_POSITIONS = [(0, 0), (-20, 0), (-40, 0)]
+
 class Snake:
 
     def __init__(self):
-        self.initial_pos = [(0, 0), (-20, 0), (-40, 0)]
         self.segments = []
         self.initialize()
 
 
     def initialize(self):
-        for position in self.initial_pos:
+        for position in STARTING_POSITIONS:
             new_segment = Turtle(shape="square")
             new_segment.color("white")
             new_segment.penup()
