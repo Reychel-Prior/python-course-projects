@@ -7,6 +7,7 @@ class Scoreboard(Turtle):
         self.penup()
         self.hideturtle()
         self.score = 0
+        self.goto(0, 260)
         self.update_score()
 
 
