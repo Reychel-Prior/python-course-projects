@@ -1,7 +1,7 @@
 from turtle import Turtle
 
-WIDTH = 100
-LENGTH = 20
+WIDTH = 1
+LENGTH = 5
 MOVE_DISTANCE = 20
 
 class Paddle(Turtle):
