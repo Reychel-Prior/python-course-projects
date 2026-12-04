@@ -6,14 +6,14 @@ MOVE_DISTANCE = 20
 
 class Paddle(Turtle):
 
-    def __init__(self, x_cor, y_cor):
+    def __init__(self, coords):
         super().__init__()
         self.shape("square")
         self.color("white")
         self.penup()
         self.setheading(90)
         self.shapesize(stretch_wid=WIDTH, stretch_len=LENGTH)
-        self.goto(x_cor, y_cor)
+        self.goto(coords)
 
 
     def up(self):
