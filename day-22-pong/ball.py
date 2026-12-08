@@ -14,4 +14,4 @@ class Ball(Turtle):
 
     def move(self):
 
-        self.goto(self.xcor() + (20 * direction_x), self.ycor() + (20 * direction_y))
+        self.goto(self.xcor() + (10 * direction_x), self.ycor() + (10 * direction_y))
