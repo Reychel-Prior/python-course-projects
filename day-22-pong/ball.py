@@ -19,3 +19,7 @@ class Ball(Turtle):
 
     def change_x(self):
         self.direction_x = -1
+
+
+    def change_y(self):
+        self.direction_y = -1
