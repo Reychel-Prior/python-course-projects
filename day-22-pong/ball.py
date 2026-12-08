@@ -22,4 +22,4 @@ class Ball(Turtle):
 
 
     def change_y(self):
-        self.direction_y = -1
+        self.direction_y *= -1
