@@ -17,5 +17,7 @@ class Ball(Turtle):
         self.goto(new_x, new_y)
 
 
-    def bounce(self):
+    def bounce_y(self):
         self.y_move *= -1
+
+
