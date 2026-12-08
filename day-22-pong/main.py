@@ -30,6 +30,6 @@ while game_is_on:
     time.sleep(0.05)
 
     if ball.ycor() > 280 or ball.ycor() < -280:
-        ball.change_y()
+        ball.bounce()
 
 screen.exitonclick()
