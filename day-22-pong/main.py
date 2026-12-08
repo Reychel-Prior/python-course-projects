@@ -1,5 +1,6 @@
 from turtle import Turtle, Screen
 from paddle import Paddle
+from ball import Ball
 import time
 
 COORDS_1 = (350, 0)
@@ -13,6 +14,7 @@ screen.tracer(0) # turn off any auto screen update
 
 paddle_1 = Paddle(COORDS_1)
 paddle_2 = Paddle(COORDS_2)
+ball = Ball()
 
 screen.listen()
 screen.onkey(paddle_1.up, "Up")
