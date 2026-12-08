@@ -39,8 +39,14 @@ while game_is_on:
     if ball.distance(paddle_1) < 50 and ball.xcor() > 320 or ball.distance(paddle_2) < 50 and ball.xcor() < -320:
         ball.bounce_x()
 
-    # Detect collision with outer walls
-    if ball.xcor() > 380 or ball.xcor() < -380:
+    # When right paddle misses
+    if ball.xcor() > 380:
         ball.reset_position()
+        scoreboard.l_point()
+
+    # When left paddle misses
+    if ball.xcor() < -380:
+        ball.reset_position()
+        scoreboard.r_point()
 
 screen.exitonclick()
