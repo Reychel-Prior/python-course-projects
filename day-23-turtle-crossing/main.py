@@ -13,6 +13,7 @@ while game_is_on:
     time.sleep(0.1)
     screen.update()
 
+# Note to self: this creates problems somehow, check it later (TODOs)
 # TODO: 1. Create player behaviour
 # Make the player move only with "up" key
 
