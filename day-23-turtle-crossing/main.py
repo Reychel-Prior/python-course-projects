@@ -17,19 +17,21 @@ screen.onkey(player.move, "Up")
 
 game_is_on = True
 while game_is_on:
+    # Randomly generate cars at random intervals
     if random.randint(0, 4) == 0:
         car_manager.add_car()
+
+    # Move all the cars at once
     car_manager.move_cars()
+
+    # Check if the player has passed all the cars to trigger a level up
+    if player.ycor() > 280:
+        player.level_up()
+
     time.sleep(0.1)
     screen.update()
 
 # Note to self: this creates problems somehow, check it later (TODOs)
-
-# TODO: 2. Create the car behaviour
-# Make a single car
-# Make a bunch of random colored cars
-# Make them spawn and go to the left indefinitely
-
 # TODO: 3. Create level up system
 # Check when the player is at the top of the screen
 # Make the cars go faster when that happens
