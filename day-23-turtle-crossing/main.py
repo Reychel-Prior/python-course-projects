@@ -34,15 +34,10 @@ while game_is_on:
     # Check if player has crashed with any car
     for car in car_manager.cars:
         if player.distance(car) < 30:
-            time.sleep(1)
+            scoreboard.game_over()
             game_is_on = False
 
     time.sleep(0.05)
     screen.update()
 
-# Note to self: this creates problems somehow, check it later (TODOs)
-
-
-# TODO: 5. Set up scoreboard
-# Put score at the top of the screen
-# Put "Game Over" when player dies
+screen.exitonclick()
