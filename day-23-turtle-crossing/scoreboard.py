@@ -9,7 +9,7 @@ class Scoreboard(Turtle):
         super().__init__()
         self.penup()
         self.hideturtle()
-        self.score = 0
+        self.level = 0
         self.goto(0, 260)
         self.color("black")
         self.write_score()
@@ -17,8 +17,8 @@ class Scoreboard(Turtle):
 
     def write_score(self):
         self.clear()
-        self.write(f"Score: {self.score}", False, align="right", font=FONT)
+        self.write(f"Level: {self.level}", False, align="right", font=FONT)
 
-    def add_point(self):
-        self.score += 1
+    def level_up(self):
+        self.level += 1
         self.write_score()
