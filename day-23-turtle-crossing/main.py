@@ -29,13 +29,16 @@ while game_is_on:
         player.level_up()
         car_manager.level_up()
 
+    # Check if player has crashed with any car
+    for car in car_manager.cars:
+        if player.distance(car) < 20:
+            print("Game Over")
+
     time.sleep(0.05)
     screen.update()
 
 # Note to self: this creates problems somehow, check it later (TODOs)
-# TODO: 3. Create level up system
-# Check when the player is at the top of the screen
-# Make the cars go faster when that happens
+
 
 # TODO: 4. Add Game over sequence
 # Check if the player has touched any car
