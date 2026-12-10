@@ -29,6 +29,7 @@ while game_is_on:
     if player.ycor() > 270:
         player.level_up()
         car_manager.level_up()
+        scoreboard.add_point()
 
     # Check if player has crashed with any car
     for car in car_manager.cars:
