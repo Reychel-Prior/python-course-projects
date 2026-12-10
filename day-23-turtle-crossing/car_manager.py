@@ -2,8 +2,8 @@ from turtle import Turtle
 import random
 
 COLORS = ["red", "orange", "yellow", "green", "blue", "purple"]
-STARTING_MOVE_DISTANCE = 5
-MOVE_INCREMENT = 10
+STARTING_MOVE_DISTANCE = 2
+MOVE_INCREMENT = 2
 
 
 class CarManager:
@@ -20,7 +20,7 @@ class CarManager:
         new_car.color(random.choice(COLORS))
         new_car.setheading(180)
         new_car.turtlesize(stretch_len=2)
-        new_car.goto(320, random.randint(-240, 240))
+        new_car.goto(320, random.randint(-220, 220))
         self.cars.append(new_car)
 
     def move_cars(self):

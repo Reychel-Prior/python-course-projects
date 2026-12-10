@@ -25,11 +25,11 @@ while game_is_on:
     car_manager.move_cars()
 
     # Check if the player has passed all the cars to trigger a level up
-    if player.ycor() > 280:
+    if player.ycor() > 270:
         player.level_up()
         car_manager.level_up()
 
-    time.sleep(0.1)
+    time.sleep(0.05)
     screen.update()
 
 # Note to self: this creates problems somehow, check it later (TODOs)
