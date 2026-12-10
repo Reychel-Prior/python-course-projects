@@ -19,7 +19,7 @@ screen.onkey(player.move, "Up")
 game_is_on = True
 while game_is_on:
     # Randomly generate cars at random intervals
-    if random.randint(0, 4) == 0:
+    if random.randint(0, 6) == 0:
         car_manager.add_car()
 
     # Move all the cars at once
