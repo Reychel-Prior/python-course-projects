@@ -9,6 +9,8 @@ class Player(Turtle):
 
     def __init__(self):
         super().__init__()
+        self.shape("turtle")
+        self.setheading(90)
         self.color("black")
         self.penup()
         self.goto(STARTING_POSITION)
