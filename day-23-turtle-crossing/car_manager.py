@@ -20,7 +20,7 @@ class CarManager:
         new_car.color(random.choice(COLORS))
         new_car.setheading(180)
         new_car.turtlesize(stretch_len=2)
-        new_car.goto(280, random.randint(-240, 240))
+        new_car.goto(300, random.randint(-240, 240))
         self.cars.append(new_car)
 
     def move_cars(self):
