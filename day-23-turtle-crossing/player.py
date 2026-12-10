@@ -14,3 +14,7 @@ class Player(Turtle):
         self.color("black")
         self.penup()
         self.goto(STARTING_POSITION)
+
+
+    def move(self):
+        self.forward(MOVE_DISTANCE)
