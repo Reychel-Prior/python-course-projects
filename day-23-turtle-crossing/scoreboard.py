@@ -11,10 +11,10 @@ class Scoreboard(Turtle):
         self.hideturtle()
         self.score = 0
         self.goto(0, 260)
-        self.color("white")
+        self.color("black")
         self.write_score()
 
 
     def write_score(self):
         self.clear()
-        self.write(f"Score: {self.score}", False, align="left", font=FONT)
+        self.write(f"Score: {self.score}", False, align="right", font=FONT)
