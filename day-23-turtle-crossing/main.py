@@ -27,6 +27,7 @@ while game_is_on:
     # Check if the player has passed all the cars to trigger a level up
     if player.ycor() > 280:
         player.level_up()
+        car_manager.level_up()
 
     time.sleep(0.1)
     screen.update()

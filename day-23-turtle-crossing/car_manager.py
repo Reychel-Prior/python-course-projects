@@ -26,3 +26,6 @@ class CarManager:
     def move_cars(self):
         for car in self.cars:
             car.forward(self.move_distance)
+
+    def level_up(self):
+        self.move_distance += MOVE_INCREMENT
