@@ -7,10 +7,13 @@
     #Hint2: This method will also help you: https://www.w3schools.com/python/ref_string_replace.asp
         #Hint3: THis method will help you: https://www.w3schools.com/python/ref_string_strip.asp
 
-with open("./Input/Letters/starting_letter.txt", "r") as file:
+STARTING_LETTER = "./Input/Letters/starting_letter.txt"
+INVITED_NAMES = "./Input/Names/invited_names.txt"
+
+with open(STARTING_LETTER, "r") as file:
     content = file.read()
     print(content)
 
-with open("./Input/Names/invited_names.txt", "r") as file:
+with open(INVITED_NAMES, "r") as file:
     names = file.readlines()
     print(names)
