@@ -10,3 +10,7 @@
 with open("./Input/Letters/starting_letter.txt", "r") as file:
     content = file.read()
     print(content)
+
+with open("./Input/Names/invited_names.txt", "r") as file:
+    names = file.readlines()
+    print(names)
