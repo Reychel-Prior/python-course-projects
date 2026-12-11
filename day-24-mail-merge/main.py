@@ -13,4 +13,8 @@ with open(INVITED_NAMES, "r") as file:
     names = file.readlines() # List of names
 
 for name in names:
-    print(name.strip("\n"))
+    formatted_name = name.strip("\n")
+    with open(f"./Output/ReadyToSend/letter_for_{formatted_name}.txt", "w") as file:
+        new_letter = content
+        new_letter = new_letter.replace("[name]", formatted_name)
+        file.write(new_letter)
