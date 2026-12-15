@@ -19,4 +19,19 @@ import pandas
 SQUIRREL_DATA = "2018_Central_Park_Squirrel_Census_-_Squirrel_Data.csv"
 data = pandas.read_csv(SQUIRREL_DATA)
 
-print(data)
+fur_colors = data["Primary Fur Color"].tolist()
+print(fur_colors)
+gray = 0
+cinnamon = 0
+black = 0
+for fur in fur_colors:
+    if fur == "Gray":
+        gray += 1
+    elif fur == "Cinnamon":
+        cinnamon += 1
+    elif fur == "Black":
+        black += 1
+
+print(f"Gray: {gray}")
+print(f"Cinnamon: {cinnamon}")
+print(f"Black: {black}")
