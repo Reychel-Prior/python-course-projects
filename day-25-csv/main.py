@@ -32,6 +32,14 @@ for fur in fur_colors:
     elif fur == "Black":
         black += 1
 
-print(f"Gray: {gray}")
-print(f"Cinnamon: {cinnamon}")
-print(f"Black: {black}")
+# print(f"Gray: {gray}")
+# print(f"Cinnamon: {cinnamon}")
+# print(f"Black: {black}")
+
+new_data = {
+    "Fur color": ["grey", "cinnamon", "black"],
+    "Count": [gray, cinnamon, black]
+}
+
+new_dataframe = pandas.DataFrame(new_data)
+print(new_dataframe)
