@@ -1,12 +1,3 @@
-#Loop through rows of a data frame
-#for (index, row) in student_data_frame.iterrows():
-    #Access index and row
-    #Access row.student or row.score
-    #pass
-
-# Keyword Method with iterrows()
-# {new_key:new_value for (index, row) in df.iterrows()}
-
 #TODO 1. Create a dictionary in this format:
 # {"A": "Alfa", "B": "Bravo"}
 
@@ -15,7 +6,11 @@
 import pandas
 
 nato_dataframe = pandas.read_csv("nato_phonetic_alphabet.csv")
-print(nato_dataframe)
+#print(nato_dataframe)
 
 nato_dictionary = {row.letter:row.code for (index, row) in nato_dataframe.iterrows()}
-print(nato_dictionary)
+#print(nato_dictionary)
+
+user_word = input("Enter a word: ").upper()
+nato_list = [nato_dictionary[letter] for letter in user_word]
+print(nato_list)
