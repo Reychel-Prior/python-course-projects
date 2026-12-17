@@ -15,5 +15,7 @@
 import pandas
 
 nato_dataframe = pandas.read_csv("nato_phonetic_alphabet.csv")
-
 print(nato_dataframe)
+
+nato_dictionary = {row.letter:row.code for (index, row) in nato_dataframe.iterrows()}
+print(nato_dictionary)
