@@ -11,6 +11,15 @@ nato_dataframe = pandas.read_csv("nato_phonetic_alphabet.csv")
 nato_dictionary = {row.letter:row.code for (index, row) in nato_dataframe.iterrows()}
 #print(nato_dictionary)
 
-user_word = input("Enter a word: ").upper()
-nato_list = [nato_dictionary[letter] for letter in user_word]
-print(nato_list)
+def nato_alphabet():
+    user_word = input("Enter a word: ").upper()
+
+    try:
+        nato_list = [nato_dictionary[letter] for letter in user_word]
+    except KeyError:
+        print("Sorry, try again using ONLY letters!")
+        nato_alphabet()
+    else:
+        print(nato_list)
+
+nato_alphabet()
